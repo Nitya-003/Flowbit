@@ -1,0 +1,27 @@
+:root {
+  color-scheme: dark;
+
+  --bg: #050505;
+  --surface: #0e0e11;
+  --elevated: #16161b;
+  --border: #26262e;
+
+  --text: #f5f5f7;
+  --text-muted: #9a9aa8;
+
+  --primary: #8b5cf6;
+  --primary-fill: #7c3aed;
+  --primary-foreground: #ffffff;
+
+  --cyan: #22d3ee;
+  --success: #34d399;
+  --warning: #fbbf24;
+  --danger: #fb7185;
+
+  --radius: 10px;
+  --focus-ring: 0 0 0 2px #050505, 0 0 0 4px rgba(139, 92, 246, 0.55);
+
+  --gradient-brand: linear-gradient(135deg, #8b5cf6 0%, #22d3ee 100%);
+  --duration-fast: 150ms;
+  --duration-normal: 200ms;
+}

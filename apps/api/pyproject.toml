@@ -1,0 +1,48 @@
+[project]
+name = "flowbit-api"
+version = "0.1.0"
+description = "Flowbit Modular Monolith API (FastAPI + SQLAlchemy + Alembic)"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115.0",
+  "uvicorn[standard]>=0.34.0",
+  "sqlalchemy>=2.0.38",
+  "alembic>=1.14.1",
+  "pydantic>=2.10.6",
+  "pydantic-settings>=2.7.1",
+  "email-validator>=2.2.0",
+  "argon2-cffi>=23.1.0",
+  "PyJWT>=2.10.1",
+  "httpx>=0.28.1",
+  "python-multipart>=0.0.20",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3.4",
+  "ruff>=0.9.6",
+  "mypy>=1.15.0",
+]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+src = ["app", "alembic", "tests"]
+exclude = ["alembic/versions"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+ignore = ["B008"]
+
+[tool.mypy]
+python_version = "3.14"
+strict = true
+warn_unused_configs = true
+
+[[tool.mypy.overrides]]
+module = ["alembic.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

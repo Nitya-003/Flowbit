@@ -1,0 +1,28 @@
+# Dependencies & build artifacts
+node_modules/
+.pnpm-store/
+dist/
+build/
+.vite/
+
+# Python / API
+.venv/
+__pycache__/
+*.py[cod]
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db

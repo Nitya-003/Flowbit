@@ -1,0 +1,6 @@
+pyproject.toml
+flowbit_api.egg-info/PKG-INFO
+flowbit_api.egg-info/SOURCES.txt
+flowbit_api.egg-info/dependency_links.txt
+flowbit_api.egg-info/requires.txt
+flowbit_api.egg-info/top_level.txt
