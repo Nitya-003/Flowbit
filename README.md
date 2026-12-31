@@ -1,4 +1,4 @@
-# Flowbit — Project Management & Workflow Collaboration Platform
+# Flowbit - Project Management & Workflow Collaboration Platform
 
 Flowbit is a multi-tenant project management and workflow collaboration platform built as a **modular monolith** (`apps/web`, `apps/api`, `packages/shared`) with strict server-side `workspace_id` isolation, a single canonical RBAC permission matrix, dark developer-focused UI primitives, and a server-isolated AI assistant module.
 
@@ -98,13 +98,6 @@ In terminal 2 (Web on port `5173`, proxying `/api` to `127.0.0.1:8000`):
 ```powershell
 pnpm --filter @flowbit/web dev --host 0.0.0.0 --port 5173
 ```
-
-### Key Local URLs
-- **Login:** http://localhost:5173/login
-- **Sign Up:** http://localhost:5173/signup
-- **Design System Showcase:** http://localhost:5173/design
-- **Workspace App:** http://localhost:5173/app
-- **API Health & OpenAPI Docs:** http://127.0.0.1:8000/api/v1/health · http://127.0.0.1:8000/api/docs
 
 ---
 
